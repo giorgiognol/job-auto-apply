@@ -1,0 +1,17 @@
+{
+  "first_name": "Ada",
+  "last_name": "Rossi",
+  "email": "ada@example.com",
+  "phone": "+39 055 0000000",
+  "location": "Florence, Italy",
+  "linkedin": "https://www.linkedin.com/in/your-name",
+  "website": "",
+  "cv": "cv.pdf",
+  "cover_letter": "",
+  "answers": [
+    {"question": "authori[sz]ed to work in the (us|united states)", "answer": "No"},
+    {"question": "authori[sz]ed to work in (italy|the eu)", "answer": "Yes"},
+    {"question": "salary", "answer": "EUR 50,000 gross per year"},
+    {"question": "how did you hear", "answer": "Company website"}
+  ]
+}
