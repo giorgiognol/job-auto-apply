@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/demo.svg" width="100%" alt="The tool fills in a job application with your answers and lists the questions that need you."></p>
+<p align="center"><img src="docs/cover.png" width="100%" alt="Stop typing your name. A job application form filled in by the tool, with one question left for you."></p>
 
 # Job Auto Apply
 
