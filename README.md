@@ -6,7 +6,7 @@
 
 You write your details and answers once. The tool opens the form, fills it in, attaches your CV and tells you which questions still need you. It works with company forms on Greenhouse, Lever and Ashby.
 
-> **Prefer that I set it up for you?** I install it on your computer, write the answers file with you and test it on real job ads. **€399, one time.** [Write to me on LinkedIn](https://www.linkedin.com/in/giorgiognoli).
+> **Prefer that I set it up for you?** I install it on your computer, write the answers file with you and test it on real job ads. **€399, one time, VAT included.** [Write to me on LinkedIn](https://www.linkedin.com/in/giorgiognoli).
 
 ## Install
 
